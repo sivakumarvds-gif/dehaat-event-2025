@@ -1,0 +1,11 @@
+databaseName_massspinwheel=dbname
+databaseUser_massspinwheel=dbusername
+databasePassword_massspinwheel=dbpassword
+databaseHost_massspinwheel=localhost
+databasePort_massspinwheel=3306
+databaseName_main=dbname
+databaseUser_main=dbusername
+databasePassword_main=dbpassword
+databaseHost_main=localhost
+databasePort_main=3306
+ApplicationURL=https://localhost:8080

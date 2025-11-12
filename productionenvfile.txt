@@ -1,0 +1,12 @@
+databaseName_massspinwheel=
+databaseUser_massspinwheel=
+databasePassword_massspinwheel=
+databaseHost_massspinwheel=localhost
+databasePort_massspinwheel=3306
+databaseName_main=
+databaseUser_main=
+databasePassword_main=
+databaseHost_main=localhost
+databasePort_main=3306
+
+ApplicationURL=http://localhost/
